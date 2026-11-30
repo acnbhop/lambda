@@ -1,0 +1,11 @@
+[package]
+name = "lambda-cli"
+description = "Lambda command-line interface."
+version.workspace = true
+edition.workspace = true
+license.workspace = true
+
+[dependencies]
+[[bin]]
+name = "lambda"
+path = "src/main.rs"

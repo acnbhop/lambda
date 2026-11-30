@@ -1,0 +1,8 @@
+[package]
+name = "lambda-steam"
+description = "Steam Workshop publishing and downloads (replaces CrowbarSteamPipe)."
+version.workspace = true
+edition.workspace = true
+license.workspace = true
+
+[dependencies]

@@ -1,0 +1,8 @@
+[package]
+name = "lambda-games"
+description = "Game setups, game paths and app settings (replaces SteamAppInfos and AppSettings)."
+version.workspace = true
+edition.workspace = true
+license.workspace = true
+
+[dependencies]

@@ -1,0 +1,21 @@
+[workspace]
+resolver = "3"
+members = ["crates/*"]
+
+[workspace.package]
+version = "0.1.0"
+edition = "2024"
+license = "CC-BY-SA-3.0"
+repository = ""
+
+[workspace.dependencies]
+lambda-io = { path = "crates/lambda-io" }
+lambda-package = { path = "crates/lambda-package" }
+lambda-mdl = { path = "crates/lambda-mdl" }
+lambda-decompile = { path = "crates/lambda-decompile" }
+lambda-compile = { path = "crates/lambda-compile" }
+lambda-games = { path = "crates/lambda-games" }
+lambda-steam = { path = "crates/lambda-steam" }
+
+# External
+thiserror = "2"

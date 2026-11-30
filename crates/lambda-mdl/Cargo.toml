@@ -1,0 +1,8 @@
+[package]
+name = "lambda-mdl"
+description = "Compiled model formats: MDL (all versions), VVD, VTX, PHY, ANI (replaces Core/GameModel parsing)."
+version.workspace = true
+edition.workspace = true
+license.workspace = true
+
+[dependencies]
